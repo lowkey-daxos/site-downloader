@@ -1,0 +1,82 @@
+Site Downloader - Third-party notices
+=====================================
+
+Site Downloader itself is licensed under the MIT License (see LICENSE).
+
+The userscript loads or contains the following third-party work. Their licenses require that the
+notices below stay with the project, so please keep this file in the repository and in any
+distribution of the built userscript.
+
+
+1) JSZip 3.10.1
+---------------
+https://github.com/Stuk/jszip
+Loaded at runtime from cdnjs through a Tampermonkey @require directive; the JSZip source is not
+stored in this repository.
+
+The MIT License (MIT)
+
+Copyright (c) 2009-2016 Stuart Knightley, David Duponchel, Franz Buchinger, António Afonso
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+2) JSZip browser build dependencies
+-----------------------------------
+The cdnjs build of JSZip also contains these libraries, all under the MIT License (same terms as
+above), each with its own copyright line:
+
+- pako - Copyright (C) 2014-2017 by Vitaly Puzrin and Andrei Tuputcyn
+  https://github.com/nodeca/pako
+- lie - Copyright (c) 2014-2018 Calvin Metcalf, Jordan Harband
+  https://github.com/calvinmetcalf/lie
+- immediate - Copyright (c) 2012 Barnesandnoble.com, llc, Donavon West, Domenic Denicola,
+  Brian Cavalier
+  https://github.com/calvinmetcalf/immediate
+
+
+3) Feather Icons
+----------------
+https://github.com/feathericons/feather
+Two icons (a gear and a left arrow) are embedded in the panel markup as SVG paths.
+
+The MIT License (MIT)
+
+Copyright (c) 2013-2023 Cole Bemis
+
+Licensed under the same MIT terms as the license text in section 1.
+
+
+4) Build and test tooling (not distributed)
+-------------------------------------------
+The repository uses esbuild, ESLint, Prettier and jsdom as development dependencies. They are
+installed locally with npm and are not part of dist/site-downloader.user.js. Their licenses apply to
+the development environment only:
+
+- esbuild - MIT, https://github.com/evanw/esbuild
+- ESLint - MIT, https://github.com/eslint/eslint
+- Prettier - MIT, https://github.com/prettier/prettier
+- jsdom - MIT, https://github.com/jsdom/jsdom
+
+
+Not distributed with Site Downloader
+-------------------------------------
+- Tampermonkey is a separate browser extension and is not bundled.
+- cdnjs is only the host for the @require file; no cdnjs code is part of this repository.
+- System fonts used by the panel are loaded from the user's own operating system.

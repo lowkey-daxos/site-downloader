@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build output is committed on purpose: Tampermonkey installs it straight from
+# raw.githubusercontent.com, so dist/ must stay in the repository.
