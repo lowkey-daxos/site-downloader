@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Site Downloader</title>
+    <meta
+      name="description"
+      content="Tampermonkey userscript that saves a page as a ZIP or one TXT file, with links rewritten for offline reading."
+    />
+    <meta name="theme-color" content="#111214" />
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header>
+      <span class="mark">site downloader</span>
+      <span class="ver">v3.1.0</span>
+    </header>
+
+    <main>
+      <h1>keep a page for offline reading</h1>
+
+      <p>
+        saves the page you are reading, together with its stylesheet, images and fonts, into one
+        zip. the links inside are rewritten, so the copy opens without a connection and without
+        asking the server for anything.
+      </p>
+
+      <p>
+        it is meant for your own offline copies. whether a page may be saved at all, and what you
+        may do with the copy afterwards, depends on the site and on the licence of its content, so
+        read the terms first.
+      </p>
+
+      <ul>
+        <li>runs as a tampermonkey userscript, the tab is on the right</li>
+        <li><code>index.html</code> sits at the root of the zip</li>
+        <li>there is also a txt export if you only want to read the code</li>
+        <li>no crawling, no logins, no drm</li>
+      </ul>
+
+      <p class="get">
+        <a
+          href="https://raw.githubusercontent.com/lowkey-daxos/site-downloader/main/dist/site-downloader.user.js"
+          >install the userscript</a
+        >
+        &middot;
+        <a href="https://github.com/lowkey-daxos/site-downloader">source and docs</a>
+      </p>
+
+      <p class="fine">
+        mit licence. tested in chrome and firefox with tampermonkey 5. a page being online does not
+        mean you can republish it.
+      </p>
+    </main>
+  </body>
+</html>

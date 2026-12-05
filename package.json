@@ -1,0 +1,43 @@
+{
+  "name": "site-downloader",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Tampermonkey userscript that saves a page as a ZIP or one TXT file, with links rewritten for offline reading.",
+  "keywords": [
+    "tampermonkey",
+    "userscript",
+    "website-downloader",
+    "offline",
+    "zip"
+  ],
+  "author": "lowkey-daxos",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lowkey-daxos/site-downloader.git"
+  },
+  "homepage": "https://lowkey-daxos.github.io/site-downloader/",
+  "bugs": {
+    "url": "https://github.com/lowkey-daxos/site-downloader/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "pretest": "node scripts/build.mjs",
+    "test": "node --test",
+    "lint": "eslint src scripts tests",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "verify": "npm run lint && npm run format:check && npm test && npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "jsdom": "^29.1.1",
+    "prettier": "^3.10.1"
+  }
+}
